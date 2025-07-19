@@ -24,6 +24,8 @@ import time
 import ci_test_lib
 
 
+import utils.transport
+import utils.session
 class BuildTestSuitesLocalTest(ci_test_lib.TestCase):
 
   def setUp(self):
